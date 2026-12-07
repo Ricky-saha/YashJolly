@@ -79,7 +79,6 @@ h3 { font-size: var(--text-title); font-weight: 400; line-height: 1.2; letter-sp
 .project--flip .project__media { grid-column: 6 / span 7; order: 2; }
 .project--flip .project__text { grid-column: 1 / span 4; order: 1; }
 .project__title { color: inherit; text-decoration: none; border-radius: 2px; transition: color var(--dur-short) var(--ease-out); }
-.project__title:hover { color: var(--color-accent); }
 .project__title:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 4px; }
 .project__text > .link { justify-self: start; }
 .project__site { font-size: var(--text-sm); color: var(--color-muted); }
@@ -127,21 +126,20 @@ h3 { font-size: var(--text-title); font-weight: 400; line-height: 1.2; letter-sp
 
 
 
-/* ---------- visit icon (opens the live site) ---------- */
-.visit { display: inline-grid; place-items: center; flex-shrink: 0; width: 44px; height: 44px; border: 1px solid var(--color-gold-line); border-radius: var(--radius-pill); color: var(--color-accent); text-decoration: none; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); }
-.visit svg { transition: transform var(--dur-short) var(--ease-out); }
-.visit:hover { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
-.visit:hover svg { transform: translate(2px, -2px); }
-.visit:active svg { transform: translate(1px, -1px); }
-.visit:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
-.project__name, .case__name { display: flex; align-items: center; gap: var(--space-md); min-width: 0; }
-.case__name h2 { min-width: 0; }
+/* ---------- visit arrow (home projects, opens the live site) ---------- */
+.project__name { display: flex; align-items: center; gap: var(--space-xs); min-width: 0; }
+.visit { display: inline-grid; place-items: center; flex-shrink: 0; width: 44px; height: 44px; color: var(--color-muted); text-decoration: none; border-radius: var(--radius-card); transition: color var(--dur-short) var(--ease-out); }
+.visit svg { width: 22px; height: 22px; transition: transform var(--dur-short) var(--ease-out); }
+.project:hover .project__title, .project:focus-within .project__title { color: var(--color-accent); }
+.project:hover .visit, .project:focus-within .visit { color: var(--color-accent); }
+.project:hover .visit svg, .project:focus-within .visit svg { transform: translate(3px, -3px); }
+.visit:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
 
 /* ---------- case index (work page head) ---------- */
 .page-head__text { display: grid; gap: var(--space-lg); }
 .case-index ol { list-style: none; margin: 0; padding: 0; border-top: var(--rule-hair) solid var(--color-gold-line); }
-.case-index li { display: flex; align-items: center; gap: var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); }
-.case-index__row { flex: 1; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name what" "where where"; gap: var(--space-2xs) var(--space-md); padding-block: var(--space-lg); text-decoration: none; color: var(--color-ink); border-radius: 2px; }
+.case-index li { border-bottom: var(--rule-hair) solid var(--color-rule); }
+.case-index__row { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name what" "where where"; gap: var(--space-2xs) var(--space-md); padding-block: var(--space-lg); text-decoration: none; color: var(--color-ink); border-radius: 2px; }
 .case-index__name { grid-area: name; font-family: var(--font-display); font-size: var(--text-title); line-height: 1.2; transition: color var(--dur-short) var(--ease-out); }
 .case-index__what { grid-area: what; align-self: center; color: var(--color-accent); font-size: var(--text-sm); }
 .case-index__where { grid-area: where; color: var(--color-muted); font-size: var(--text-sm); }
