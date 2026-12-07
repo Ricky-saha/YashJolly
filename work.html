@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work, EngageHub and HopOnCarrer, by Yash Jolly</title>
+  <meta name="description" content="Case notes on EngageHub and HopOnCarrer, and how an engagement with Yash Jolly's team runs from idea to scale.">
+  <meta name="theme-color" content="#121110">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&family=Gloock&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__in">
+      <a class="wordmark" href="index.html" aria-label="Yash Jolly, home">Yash Jolly</a>
+      <nav class="nav__links" aria-label="Main">
+        <ul>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="work.html" aria-current="page">Work</a></li>
+          <li><a href="index.html#about">About</a></li>
+        </ul>
+        <a class="btn btn--nav" href="index.html#contact">Start a project</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="container page-head__in settle">
+        <h1 id="page-title" style="--i:0">The work, one product at a time.</h1>
+        <p class="lede" style="--i:1">What we built, who it serves and where it lives now.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="eh-title">
+      <div class="container case">
+        <div class="case__media">
+          <figure class="shot">
+            <img src="images/screens/engagehub-desktop.jpg" width="2880" height="1800" alt="The EngageHub homepage on a desktop screen, with exam preparation, academics, services and events in the menu" fetchpriority="high">
+          </figure>
+          <figure class="shot">
+            <img src="images/screens/engagehub-phone.jpg" width="780" height="1688" alt="The same homepage on a phone, menu folded away" loading="lazy">
+          </figure>
+        </div>
+        <div class="case__body">
+          <h2 id="eh-title">EngageHub</h2>
+          <div class="case__detail">
+            <p>An education services company needed one place for students and parents to find exam preparation, academics, services, events and workshops, and to enquire in one step from any page.</p>
+            <dl class="facts">
+              <dt>Sector</dt><dd>Education services</dd>
+              <dt>Our role</dt><dd><span class="fill" data-fill="engagehub-role">What we built, to add</span></dd>
+              <dt>Status</dt><dd>Live at <a class="link" href="https://www.engagehub.me" target="_blank" rel="noopener">engagehub.me</a></dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="hc-title">
+      <div class="container project project--flip">
+        <figure class="project__media slot-frame" data-slot="hoponcarrer-work" data-alt="The HopOnCarrer homepage">
+          <p>The HopOnCarrer screenshot goes here at launch.</p>
+        </figure>
+        <div class="project__text">
+          <h2 id="hc-title">HopOnCarrer</h2>
+          <p class="muted">Our current build. The case note goes up the day it launches.</p>
+          <dl class="facts"><dt>Status</dt><dd>Launching</dd><dt>Address</dt><dd>hoponcarrer.in</dd></dl>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-title">
+      <div class="container">
+        <div class="head">
+          <h2 id="how-title">How an engagement runs</h2>
+          <p class="lede">Four stages, from a sketch or a live product.</p>
+        </div>
+        <ol class="steps">
+          <li><h3>Shape the idea</h3><p>We find where software solves a real problem in your business.</p></li>
+          <li><h3>Design it</h3><p>Screens, flows and a plan you can hold us to.</p></li>
+          <li><h3>Build it</h3><p>From the ground up, or on top of what you already run.</p></li>
+          <li><h3>Run and scale it</h3><p>Upkeep, upgrades and speed as your users grow.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band close" aria-labelledby="next-title">
+      <div class="container close__row">
+        <h2 id="next-title">Your product could be the third case note.</h2>
+        <div class="close__contact">
+          <p class="muted">Send a short brief and Yash will reply.</p>
+          <a class="btn" href="mailto:yashjolly0207@gmail.com">Email Yash</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__row">
+        <p>Software for startups, built on contract. © 2026 Yash Jolly</p>
+        <ul>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <p class="footer__mark" aria-hidden="true">Yash Jolly</p>
+    </div>
+  </footer>
+
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+  document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>

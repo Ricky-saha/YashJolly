@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yash Jolly, software for startups, built on contract</title>
+  <meta name="description" content="Yash Jolly and a small independent team design, build, fix and scale software for startups and growing businesses.">
+  <meta name="theme-color" content="#121110">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&family=Gloock&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__in">
+      <a class="wordmark" href="index.html" aria-label="Yash Jolly, home">Yash Jolly</a>
+      <nav class="nav__links" aria-label="Main">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+        <a class="btn btn--nav" href="#contact">Start a project</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container grid">
+        <div class="hero__text settle">
+          <h1 id="hero-title" style="--i:0">We build the software startups grow on.</h1>
+          <p class="lede" style="--i:1">A small independent team that designs, builds, fixes and scales your product.</p>
+          <div class="actions" style="--i:2">
+            <a class="btn" href="#contact">Start a project</a>
+            <a class="btn btn--quiet" href="work.html">See the work</a>
+          </div>
+        </div>
+        <figure class="hero__visual">
+          <div class="shot">
+            <img src="images/screens/engagehub-desktop.jpg" width="2880" height="1800" alt="The EngageHub homepage: a classroom photograph under the headline Empowering Students Through Quality Education" fetchpriority="high">
+          </div>
+          <div class="shot shot--phone">
+            <img src="images/screens/engagehub-phone.jpg" width="780" height="1688" alt="" loading="lazy">
+          </div>
+          <figcaption class="caption">EngageHub, live at <a class="link" href="https://www.engagehub.me" target="_blank" rel="noopener">engagehub.me</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="services" aria-labelledby="services-title">
+      <div class="container services">
+        <div class="head">
+          <h2 id="services-title">Four ways we help a startup grow</h2>
+          <p class="lede">Bring us an idea, a half-built product or a system that creaks.</p>
+        </div>
+        <ol class="ways">
+          <li><h3>Build it from zero</h3><p>Your idea, scoped, designed and shipped as a working product.</p></li>
+          <li><h3>Fix what you have</h3><p>Audits, rebuilds and upgrades for software already in use.</p></li>
+          <li><h3>Automate the busywork</h3><p>Manual steps in your operations, replaced by software.</p></li>
+          <li><h3>Keep it running</h3><p>Maintenance, speed and scale once real users arrive.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="work" class="band" aria-labelledby="work-title">
+      <div class="container">
+        <div class="head">
+          <h2 id="work-title">Shipped, and shipping next</h2>
+        </div>
+        <article class="project">
+          <figure class="project__media shot">
+            <img src="images/screens/engagehub-desktop.jpg" width="2880" height="1800" alt="" loading="lazy">
+          </figure>
+          <div class="project__text">
+            <h3>EngageHub</h3>
+            <p class="muted">A website for an education services company: exam preparation, academics, events and workshops, with an enquiry one click away.</p>
+            <dl class="facts"><dt>Status</dt><dd>Live</dd><dt>Address</dt><dd><a class="link" href="https://www.engagehub.me" target="_blank" rel="noopener">engagehub.me</a></dd></dl>
+          </div>
+        </article>
+        <article class="project project--flip">
+          <figure class="project__media slot-frame" data-slot="hoponcarrer" data-alt="The HopOnCarrer homepage">
+            <p>The HopOnCarrer screenshot goes here at launch.</p>
+          </figure>
+          <div class="project__text">
+            <h3>HopOnCarrer</h3>
+            <p class="muted">Built by the team, launching soon.</p>
+            <dl class="facts"><dt>Status</dt><dd>Launching</dd><dt>Address</dt><dd>hoponcarrer.in</dd></dl>
+            <a class="link" href="work.html">Read both case notes</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <div class="container grid about">
+        <figure class="portrait" data-slot="yash" data-alt="Yash Jolly">
+          <img src="images/people/yash.jpg" width="776" height="776" alt="Yash Jolly in a dark suit and red tie" loading="lazy" style="object-position: 50% 20%">
+          <p aria-hidden="true">YJ</p>
+        </figure>
+        <div class="about__text">
+          <h2 id="about-title">Led by Yash Jolly</h2>
+          <p>Yash is Operations Lead at GoTixi, where he joined as Entrepreneur in Residence for product and business operations. He leads a few engineers who have shipped together before.</p>
+          <dl class="facts">
+            <dt>Based in</dt><dd>Delhi, India</dd>
+            <dt>Before</dt><dd>Student intern at IBM, vice president of Haywire Club</dd>
+            <dt>Studied</dt><dd>BTech, electrical and communication engineering, MSIT</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="band close" aria-labelledby="contact-title">
+      <div class="container close__row">
+        <h2 id="contact-title">Tell us what you are building.</h2>
+        <div class="close__contact">
+          <p class="muted">A short brief is enough: the problem, the deadline, what exists today.</p>
+          <a class="btn btn--quiet" href="mailto:yashjolly0207@gmail.com">Email Yash</a>
+          <dl>
+            <dt>Email</dt><dd><a class="link" href="mailto:yashjolly0207@gmail.com">yashjolly0207@gmail.com</a></dd>
+            <dt>LinkedIn</dt><dd><a class="link" href="https://www.linkedin.com/in/yash-jolly-1b9554245/" target="_blank" rel="noopener">Yash Jolly</a></dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__row">
+        <p>Software for startups, built on contract. © 2026 Yash Jolly</p>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <p class="footer__mark" aria-hidden="true">Yash Jolly</p>
+    </div>
+  </footer>
+
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+  document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>
