@@ -2,8 +2,7 @@
  * paper: oklch(14.5% 0.008 80) · accent: oklch(80% 0.125 82) gold · display: Gloock · body: Geist (KarchaPaani's face, found in pre-flight) · hero: left text on six columns, the real EngageHub capture on six, phone capture overlapping its foot · nav: sticky wordmark left, three links, outlined gold action · footer: a mast, links over a huge gold-line wordmark · imagery: the product (live captures), two slots (HopOnCarrer at launch, Yash's portrait) · signature: the live EngageHub build, framed in a gold hairline in the hero
  * axes: dark/high-contrast-serif/warm · posture: restrained (gold is the signal: wordmark, primary, numerals, rules) · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V4 · weakest: S, startup-studio copy could be anyone's; every head names the real work (EngageHub, HopOnCarrer, Yash) instead of promises */
-/* Hallmark · waive 42 · footer is one link row over a giant gold-line wordmark, no social row or columns · the KarchaPaani footer Yash's site was asked to borrow, kept as its signature close */
-/* Hallmark · waive 81 · two empty slots, the HopOnCarrer screenshot on both pages · HopOnCarrer has not launched, so no stand-in may pretend to be its screen */
+/* Hallmark · waive 42 · footer is brand, links and contact over a giant gold-line wordmark, no social row · the KarchaPaani footer Yash's site was asked to borrow, kept as its signature close */
 @import url("./tokens.css");
 @import url("./base.css");
 
@@ -80,8 +79,6 @@ h3 { font-size: var(--text-title); font-weight: 400; line-height: 1.2; letter-sp
 .project--flip .project__media { grid-column: 6 / span 7; order: 2; }
 .project--flip .project__text { grid-column: 1 / span 4; order: 1; }
 .project__site { font-size: var(--text-sm); color: var(--color-muted); }
-.slot-frame { aspect-ratio: 16 / 10; border-radius: var(--radius-card); outline: 1px dashed var(--color-rule-strong); display: grid; place-items: center; }
-.slot-frame > p { color: var(--color-muted); font-size: var(--text-sm); text-align: center; max-width: 30ch; }
 .facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: var(--space-sm) var(--space-lg); margin: 0; font-size: var(--text-sm); }
 .facts dt { color: var(--color-muted); }
 .facts dd { margin: 0; color: var(--color-ink); }
@@ -125,13 +122,17 @@ h3 { font-size: var(--text-title); font-weight: 400; line-height: 1.2; letter-sp
 .case__body .facts { font-size: var(--text-md); }
 
 /* ---------- footer ---------- */
-.footer { border-top: var(--rule-hair) solid var(--color-gold-line); padding-top: var(--space-2xl); overflow: hidden; }
-.footer__row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-lg); color: var(--color-muted); font-size: var(--text-sm); }
-.footer__row ul { display: flex; flex-wrap: wrap; gap: var(--space-lg); list-style: none; margin: 0; padding: 0; }
-.footer__row a { color: var(--color-ink-2); text-decoration: none; border-radius: 2px; }
-.footer__row a:hover { color: var(--color-accent); }
-.footer__row a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
-.footer__mark { font-family: var(--font-display); font-size: clamp(3.5rem, 20.5vw, 19rem); line-height: 0.82; letter-spacing: -0.035em; color: var(--color-gold-line); margin-top: var(--space-2xl); white-space: nowrap; transform: translateY(12%); user-select: none; }
+.footer { border-top: var(--rule-hair) solid var(--color-gold-line); padding-block: var(--space-3xl) var(--space-xl); background: var(--color-paper); color: var(--color-ink); }
+.footer .container { container-type: inline-size; }
+.footer__top { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 3fr) minmax(0, 3fr); gap: var(--gap-columns); align-items: start; }
+.footer__brand { display: grid; gap: var(--space-md); }
+.footer__brand p { color: var(--color-muted); max-width: 32ch; }
+.footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-sm); }
+.footer a:not(.wordmark) { color: var(--color-ink-2); text-decoration: none; border-radius: 2px; transition: color var(--dur-short) var(--ease-out); }
+.footer a:not(.wordmark):hover { color: var(--color-accent); }
+.footer a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.footer__mark { font-family: var(--font-display); font-size: 25cqi; line-height: 1; letter-spacing: -0.03em; color: var(--color-gold-line); margin-block: var(--space-2xl) var(--space-lg); white-space: nowrap; user-select: none; }
+.footer__base { display: flex; justify-content: space-between; gap: var(--space-lg); padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); color: var(--color-muted); font-size: var(--text-sm); }
 
 /* ---------- responsive ---------- */
 @media (max-width: 60rem) {
@@ -141,6 +142,8 @@ h3 { font-size: var(--text-title); font-weight: 400; line-height: 1.2; letter-sp
   .hero__visual { margin-top: var(--space-xl); }
   .shot--phone { left: auto; right: var(--space-md); width: 30%; }
   .caption { padding-left: 0; padding-right: 36%; }
+  .footer__top { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .footer__brand { grid-column: 1 / -1; }
   .services, .close__row, .page-head__in, .case__body { grid-template-columns: minmax(0, 1fr); }
   .services .head { position: static; margin-bottom: var(--space-xl); }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-2xl); }
@@ -155,6 +158,7 @@ h3 { font-size: var(--text-title); font-weight: 400; line-height: 1.2; letter-sp
   .ways { grid-template-columns: minmax(0, 1fr); }
   .ways li, .ways li:nth-child(even) { padding: var(--space-xl) 0; border-left: 0; }
   .steps { grid-template-columns: minmax(0, 1fr); }
+  .footer__top { grid-template-columns: minmax(0, 1fr); }
   .case__media { grid-template-columns: minmax(0, 1fr); }
   .case__media .shot:last-child { max-width: 220px; }
   .nav__links ul a { font-size: var(--text-md); }
