@@ -12,7 +12,7 @@
   --color-ink: oklch(94.5% 0.012 85); --color-ink-2: oklch(80% 0.014 85); --color-muted: oklch(66% 0.016 85);
   --color-rule: oklch(29% 0.014 80); --color-rule-strong: oklch(40% 0.03 80); --color-gold-line: oklch(58% 0.09 78);
   --color-accent: oklch(80% 0.125 82); --color-accent-2: oklch(86% 0.11 86); --color-accent-ink: oklch(17% 0.02 80); --color-focus: oklch(83% 0.16 85);
-  --font-display: "Gloock", ui-serif, Georgia, serif; --font-body: "Geist", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-body);
+  --font-display: "Gloock", ui-serif, Georgia, serif; --font-body: "Geist", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-body); --font-mono: ui-monospace, "SFMono-Regular", Menlo, monospace;
   --radius-card: 6px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
   --tracking-display: -0.02em;
 }
